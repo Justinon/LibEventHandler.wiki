@@ -12,7 +12,7 @@ Head onto the "Getting Started" section to learn about setup and use.
 # Getting Started
 
 ### Downloading LibEventHandler
-The first step to using this library is downloading it. If you haven't already, go ahead and [grab it from the ESOUI page that I host it on](). After downloading it, make sure that you extract it from its zip format, such that one folder named "LibEventHandler" is present, containing a few files inside it. You'll want to make sure to drag this folder into the addon folder that you're developing. Commonly, people have a folder within their addon directory called "libs" where libraries like this one are to be gathered.
+The first step to using this library is downloading it. If you haven't already, go ahead and [grab it from the ESOUI page that I host it on](http://www.esoui.com/downloads/info1452-LibEventHandler.html). After downloading it, make sure that you extract it from its zip format, such that one folder named "LibEventHandler" is present, containing a few files inside it. You'll want to make sure to drag this folder into the addon folder that you're developing. Commonly, people have a folder within their addon directory called "libs" where libraries like this one are to be gathered.
 
 
 ### LibStub Integration
