@@ -40,9 +40,9 @@ In order to use LibEventHandler, you'll have to first understand how LibStub wor
 
 LibEventHandler holds all the functions you want to register with any event somewhere inside of an object table. You'll need to use LibStub to retrieve and return that table that is instantiated by my work using its "NewLibrary" method. The shortest way to get started with this table is to use the following line within your code, before any attempts to register events with LibEventHandler:  
 ```lua
-preferredEventManagerName = LibStub:GetLibrary("LibEventHandler-1.0")
+preferredEventManagerName = LibStub:GetLibrary("LibEventHandler-1.1")
 ```  
-(**Note: You can and should replace "1.0" with the latest version number of LibEventHandler**)  
+(**Note: You can and should replace "1.1" with the latest version number of LibEventHandler**)  
 
 Now with that code, your object reference preferredEventManagerName (which from now on I'll be referring to as **PEMN**) can be used similarly to EVENT_MANAGER!
 
