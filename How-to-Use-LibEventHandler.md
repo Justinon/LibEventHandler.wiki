@@ -107,7 +107,7 @@ Again, what makes this great is that you can unregister **a single function**  f
 * **functionName**: Pass in the reference of a function, or a function directly, here. This tells LibEventHandler what function you want to no longer be called when eventCode is fired (discussed in the FireEvent method below).  
 
 
-### PEMN:FireEvent(Object eventCode, bool async, ...)
+### PEMN:FireEvent(Object eventCode, bool/int async, ...)
 **Purpose:**
 This method is intended to **allow for the triggering of your own local events!**   
 
@@ -117,7 +117,7 @@ Calling FireEvent will allow you to have any registered functions associated wit
 
 **Parameters:**
 * **eventCode**: This eventCode is an event which must NOT be one that is already defined by ESO that you want to have triggered whenever you call this method, allowing its associated registered events to be called. Instead, you'll have to have created your own event (Details in RegisterForLocalEvent method explanation above).
-* **async**: In Layman's Terms, pass true if you want to fire eventCode and its functions slightly delayed and pass false if you want it to fire immediately. Passing true in this parameter will utilize the zo_callLater() function, calling all functions registered to eventCode half a second later. The reason for this is it's the closest substitute for asynchronous performance that ZOS offers. Also, it's quite convenient should you need to respond to variable switching or any other weird circumstance.
+* **async**: In Layman's Terms, use async if you want to have an event fired separately (asynchronously) or delayed. Passing in a time in this parameter will utilize the zo_callLater() function, calling all functions registered to eventCode either 1ms later (if async is true) or after whatever time is passed into async (if async is a number). The reason for this is it's the closest substitute for asynchronous performance that ZOS offers. Also, it's quite convenient to delay it should you need to respond to variable switching or any other weird circumstance.
 * **...** : This is where the fun is! If you want, you can simply exclude this parameter, or you could have your registered functions receive extra information by passing in whatever you'd like here, whether it be one parameter or multiple. For example, in ESO's EVENT_PLAYER_COMBAT_STATE, both "eventCode" and "inCombat" are passed to functions that are registered with it upon firing. For your own local events, you may want to pass in similar information paralleled with "inCombat". Those data belong here. Don't forget to have your registered functions receive whatever information you may want to pass it!   
 
 Example:
