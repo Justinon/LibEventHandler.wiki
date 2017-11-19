@@ -96,7 +96,7 @@ local EVENT_TEST_EVENT = "EVENT_TEST_EVENT"
 * **functionName**: Pass in the reference of a function, or an anonymous function created on the spot, here. This tells LibEventHandler what function you want to have called when eventCode is fired (discussed in the FireEvent method below).  
 
 
-###PEMN:UnregisterForLocalEvent(Object eventCode, func functionName)
+### PEMN:UnregisterForLocalEvent(Object eventCode, func functionName)
 **Purpose:**
 Similar to LibEventHandler's UnregisterForEvent, however this method only applies for locally created events that are not defined by ESO. This method is used to cease the calling of a particular function upon the triggering of a local event.  
 
